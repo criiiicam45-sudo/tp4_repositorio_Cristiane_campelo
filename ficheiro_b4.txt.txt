@@ -1,1 +1,2 @@
-isto é um teste 4
+
+dotnet ef dbcontext scaffold "server=localhost;port=3307;user=root;password=12345678;database=projecto_website1;" Pomelo.EntityFrameworkCore.MySql -o Models --project .\Projeto_MVC

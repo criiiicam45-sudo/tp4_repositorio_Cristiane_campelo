@@ -1,0 +1,52 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1">
+    <mxGraphModel dx="795" dy="655" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" value="" style="group" vertex="1" connectable="0">
+          <mxGeometry x="0" y="0" width="827" height="1169" as="geometry"/>
+        </mxCell>
+        <mxCell id="1" value="Aluno" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#000000" vertex="1" connectable="1">
+          <mxGeometry x="100" y="100" width="150" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="2" value="ID_Aluno (PK), Nome, Data_Nascimento, Email, Endereço" style="text;html=1;strokeColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#ffffff;" vertex="1" connectable="0">
+          <mxGeometry width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Professor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#000000" vertex="1" connectable="1">
+          <mxGeometry x="100" y="300" width="150" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="ID_Professor (PK), Nome, Email, Especialidade" style="text;html=1;strokeColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#ffffff;" vertex="1" connectable="0">
+          <mxGeometry width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Turma" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#000000" vertex="1" connectable="1">
+          <mxGeometry x="300" y="300" width="150" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="ID_Turma (PK), Ano, Código" style="text;html=1;strokeColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#ffffff;" vertex="1" connectable="0">
+          <mxGeometry width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="Disciplina" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#000000" vertex="1" connectable="1">
+          <mxGeometry x="500" y="100" width="150" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="ID_Disciplina (PK), Nome, Código" style="text;html=1;strokeColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#ffffff;" vertex="1" connectable="0">
+          <mxGeometry width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="Matrícula" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#000000" vertex="1" connectable="1">
+          <mxGeometry x="300" y="100" width="150" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="ID_Matricula (PK), ID_Aluno (FK), ID_Turma (FK), Ano Letivo" style="text;html=1;strokeColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#ffffff;" vertex="1" connectable="0">
+          <mxGeometry width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="Atribuição" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#000000" vertex="1" connectable="1">
+          <mxGeometry x="700" y="300" width="150" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="ID_Atribuicao (PK), ID_Professor (FK), ID_Disciplina (FK), ID_Turma (FK)" style="text;html=1;strokeColor=#ffffff;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#ffffff;" vertex="1" connectable="0">
+          <mxGeometry width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="Relacionamento 1:N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.6;exitY=0;exitDx=0;exitDy=0" edge="1" parent="0" source="1" target="2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
